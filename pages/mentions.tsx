@@ -1,7 +1,5 @@
-export default function MentionsPage() {
-  return (
-    <main>
-      <h1>Mentions</h1>
-    </main>
-  );
+import Mentions from '@/markdown/mentions.mdx'
+ 
+export default function Page() {
+  return <Mentions />
 }
